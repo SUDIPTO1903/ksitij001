@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prediction Result</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h1>Prediction Result</h1>
+
+{% if error %}
+    <p style="color:red">{{ error }}</p>
+{% else %}
+    <pre>{{ output }}</pre>
+{% endif %}
+
+<a href="/">Back</a>
+
+</body>
+</html>

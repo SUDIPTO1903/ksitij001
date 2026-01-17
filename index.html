@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CMAPSS RUL Predictor</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h1>CMAPSS Engine RUL Predictor</h1>
+
+<form method="post" action="/predict">
+    <label>Dataset</label>
+    <select name="fd">
+        <option>FD001</option>
+        <option>FD002</option>
+        <option>FD003</option>
+        <option>FD004</option>
+    </select>
+
+    <label>Engine ID</label>
+    <input type="number" name="engine_id" required>
+
+    <button type="submit">Predict</button>
+</form>
+
+</body>
+</html>
